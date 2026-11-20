@@ -18,3 +18,10 @@ wf_output.json
 # OS
 .DS_Store
 Thumbs.db
+# per-run artifacts (state lives in Drive reports)
+latest_report.md
+prior_baseline.json
+weekly_args.json
+wf_output.json
+baseline_output.json
+out/
