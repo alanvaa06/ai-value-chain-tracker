@@ -1,10 +1,26 @@
+<div align="center">
+
 # AI Value Chain Tracker
 
-A multi-agent research system that maps the end-to-end AI-infrastructure value chain, scores publicly listed equities on a transparent, return-oriented composite, and runs a weekly diff to surface newly investable names. Built as [Claude Code](https://claude.com/claude-code) workflows.
+**A multi-agent research system that maps the AI-infrastructure value chain, scores listed equities 0-100, and surfaces new investable names every week**
 
-![License](https://img.shields.io/badge/license-MIT-green) ![Built with Claude Code](https://img.shields.io/badge/built%20with-Claude%20Code-d97757) ![Runtime](https://img.shields.io/badge/runtime-Node.js-339933) ![Pipeline](https://img.shields.io/badge/pipeline-baseline%20%2B%20weekly-2b6cb0)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+![Built with Claude Code](https://img.shields.io/badge/built%20with-Claude%20Code-d97757)
+![Runtime](https://img.shields.io/badge/runtime-Node.js-339933?logo=node.js&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-none-2b6cb0)
+![Pipeline](https://img.shields.io/badge/pipeline-baseline%20%2B%20weekly-2b6cb0)
+
+[Overview](#overview) · [Value chain](#the-value-chain-11-layers) · [How it works](#how-it-works) · [Getting started](#getting-started) · [Weekly diff](#weekly-diff-recurring) · [Deploy](#deploy-as-a-weekly-routine) · [Structure](#repository-structure)
+
+| 11 | 5 | 7 | 0-100 |
+| :---: | :---: | :---: | :---: |
+| value-chain layers | agents per name<br/><sub>Data · News · Bull · Bear · Synthesizer</sub> | scoring dimensions | weighted composite |
+
+</div>
 
 ---
+
+Built as [Claude Code](https://claude.com/claude-code) workflows: the AI buildout, read as a physical supply chain, turned into a ranked and continuously updated map of public equities.
 
 ## Overview
 
@@ -15,7 +31,8 @@ The AI buildout is, underneath the models, a physical supply chain: power, datac
 3. Adversarially stress-tests a shortlist (a bull and a bear agent per name) and scores each name 0-100 on a weighted rubric.
 4. Runs weekly to discover new names and material changes, diffing against the prior baseline and delivering the delta.
 
-> Disclaimer: Not investment advice. Every figure is AI-generated and labelled primary (filing/official) versus estimated. Scores are opinion, directional only. Do your own research.
+> [!WARNING]
+> **Not investment advice.** Every figure is AI-generated and labelled primary (filing/official) versus estimated. Scores are opinion, directional only. Do your own research.
 
 ## The value chain (11 layers)
 
@@ -210,4 +227,9 @@ MIT (c) 2026 Alan Vazquez. See [LICENSE](LICENSE).
 
 ---
 
-Built with [Claude Code](https://claude.com/claude-code) multi-agent workflows. Not affiliated with, or endorsed by, any company mentioned. Not investment advice.
+<div align="center">
+
+Built by **Alan Vazquez, CFA** ([@alanvaa06](https://github.com/alanvaa06)) with [Claude Code](https://claude.com/claude-code) multi-agent workflows.<br/>
+<sub>Not affiliated with, or endorsed by, any company mentioned. Not investment advice.</sub>
+
+</div>
